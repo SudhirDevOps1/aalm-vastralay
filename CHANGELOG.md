@@ -10,6 +10,14 @@ All notable changes to **Aalm Vastralay** (आलम वस्त्रालय
 
 ---
 
+## [0.1.13](https://github.com/SudhirDevOps1/aalm-vastralay/compare/v0.1.12...v0.1.13) (2026-12-07)
+
+
+### 📖 Documentation
+
+* **readme:** add What's New, Why section, Contributing, License and support badges ([fdf7e2b](https://github.com/SudhirDevOps1/aalm-vastralay/commit/fdf7e2b35b2fce4af5356dde7befaae9268f52c5))
+* **readme:** improve README with What's New, Why, Contributing and support sections ([1b23a2e](https://github.com/SudhirDevOps1/aalm-vastralay/commit/1b23a2e5bfa56f6bf9dfd85a93dab05426e80688))
+
 ## [0.1.12](https://github.com/SudhirDevOps1/aalm-vastralay/compare/v0.1.11...v0.1.12) (2026-11-22)
 
 
